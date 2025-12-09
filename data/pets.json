@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "name": "Buddy",
+        "type": "Dog",
+        "breed": "Affenpinscher",
+        "age": 1,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/affenpinscher/n02110627_13210.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 2,
+        "name": "Scout",
+        "type": "Dog",
+        "breed": "African",
+        "age": 5,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/african-wild/n02116738_5519.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 3,
+        "name": "Tucker",
+        "type": "Dog",
+        "breed": "Airedale",
+        "age": 7,
+        "size": "Large",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/airedale/n02096051_1430.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 4,
+        "name": "Scout",
+        "type": "Dog",
+        "breed": "Akita",
+        "age": 6,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/akita/Japaneseakita.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 5,
+        "name": "Buddy",
+        "type": "Dog",
+        "breed": "Appenzeller",
+        "age": 7,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/appenzeller/n02107908_4301.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 6,
+        "name": "Cooper",
+        "type": "Dog",
+        "breed": "Australian",
+        "age": 1,
+        "size": "Large",
+        "location": "Shelter Available",
+        "image": "https://images.dog.ceo/breeds/australian-shepherd/leroy.jpg",
+        "description": "A wonderful dog waiting for a loving home. Friendly, energetic, and ready to be your companion!"
+    },
+    {
+        "id": 7,
+        "name": "Cleo",
+        "type": "Cat",
+        "breed": "Tabby Cat",
+        "age": 2,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/4a6.gif",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 8,
+        "name": "Smokey",
+        "type": "Cat",
+        "breed": "Siamese Cat",
+        "age": 2,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/7df.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 9,
+        "name": "Simba",
+        "type": "Cat",
+        "breed": "Persian Cat",
+        "age": 4,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/9o6.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 10,
+        "name": "Simba",
+        "type": "Cat",
+        "breed": "Bengal Cat",
+        "age": 5,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/bbk.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 11,
+        "name": "Simba",
+        "type": "Cat",
+        "breed": "Maine Coon Cat",
+        "age": 1,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/MTUwOTAzOA.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 12,
+        "name": "Cleo",
+        "type": "Cat",
+        "breed": "Ragdoll Cat",
+        "age": 3,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/MTc4NDQ2Mw.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 13,
+        "name": "Tiger",
+        "type": "Cat",
+        "breed": "British Shorthair Cat",
+        "age": 5,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/MTkzMzc1NA.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 14,
+        "name": "Cleo",
+        "type": "Cat",
+        "breed": "Calico Cat",
+        "age": 1,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/MjA2ODQ4OQ.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 15,
+        "name": "Shadow",
+        "type": "Cat",
+        "breed": "Manx Cat",
+        "age": 3,
+        "size": "Medium",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/znCxQCEp4.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    },
+    {
+        "id": 16,
+        "name": "Ginger",
+        "type": "Cat",
+        "breed": "Sphynx Cat",
+        "age": 1,
+        "size": "Small",
+        "location": "Shelter Available",
+        "image": "https://cdn2.thecatapi.com/images/f8FUsjdUw.jpg",
+        "description": "A beautiful cat looking for a cozy home. Independent, affectionate, and perfect for any household!"
+    }
+]
